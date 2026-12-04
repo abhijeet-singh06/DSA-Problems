@@ -6,7 +6,7 @@ public:
         int ans = -1;
         while(i<=j){
             if(s[i]==s[j]){
-                ans = i;
+                return i;
                 break;
             }
             i++;
